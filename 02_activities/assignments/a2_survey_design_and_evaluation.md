@@ -46,7 +46,7 @@ Describe the purpose of your survey:
 ```
 write your answer here...
 ```
-survey aims to examine how age influences music taste, particularly perceptions of popular music. It aims to compare differences across age groups as well as changes in individual preferences over time, providing insights into the sociological relationship between age and music consumption.
+Survey aims to examine how age influences music taste, particularly perceptions of popular music. It aims to compare differences across age groups as well as changes in individual preferences over time, providing insights into the sociological relationship between age and music consumption.
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
